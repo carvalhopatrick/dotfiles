@@ -11,3 +11,6 @@
 	path = wsl/vim/.vim/pack/tpope/start/vim-sensible
 	url = https://github.com/tpope/vim-sensible
 
+[submodule "server/vim/.vim/pack/tpope/start/vim-sensible"]
+	path = server/vim/.vim/pack/tpope/start/vim-sensible
+	url = https://github.com/tpope/vim-sensible.git
